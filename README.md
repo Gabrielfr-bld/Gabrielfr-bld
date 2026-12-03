@@ -2,7 +2,7 @@
 
 <h3> 🧑🏿‍💻 Sobre mim </h3>
 
-- 💼 &nbsp; Engenheiro de software back-end com experiência em Go e Java em produção.
+- 💼 &nbsp; Engenheiro de software back-end com experiência em Go e Java.
 - 🤖 &nbsp; Uso Claude Code no desenvolvimento e construí um servidor MCP em Go para conectar um assistente de IA a serviços de backend.
 - 🔍 &nbsp; Gosto de entender as regras de negócio antes de desenhar a solução e penso em testes, investigação de falhas em produção e evolução do serviço.
 - 📡 &nbsp; APIs REST, integrações e processamento orientado a eventos.
